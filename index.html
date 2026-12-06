@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#fafafa">
+    <title>Portfolio | Rohit Singh</title>
+    <link rel="preload" as="image" href="assets/img/hero.webp" type="image/webp" fetchpriority="high">
+    <script src="assets/js/theme.js"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-row">
+            <a href="#" class="brand">Rohit Singh</a>
+            <div class="nav-right">
+                <nav class="nav-links" aria-label="Primary">
+                    <a href="#about">About</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color mode">
+                    <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                    </svg>
+                    <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                    </svg>
+                    <span class="theme-toggle-label">Light</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero" id="about">
+            <div class="hero-text">
+                <p class="eyebrow">India</p>
+                <h1>Software Engineer &amp; Problem Solver</h1>
+                <p class="lead">
+                    Building scalable backend services, internal business applications,
+                    and intelligent automation pipelines with Python, Django, FastAPI,
+                    React.js, and modern cloud tooling.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#projects">View Projects</a>
+                    <a class="btn" href="https://github.com/RohitSingh-04" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a class="btn" href="https://www.linkedin.com/in/rohiyaa" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </div>
+            </div>
+            <div class="hero-media">
+                <img
+                    src="assets/img/hero.webp"
+                    alt="Rohit Singh"
+                    width="5184"
+                    height="3456"
+                    fetchpriority="high"
+                    decoding="sync"
+                />
+            </div>
+            <a href="#experience" class="scroll-indicator" aria-label="Scroll down to experience">
+                <svg class="scroll-mouse" width="20" height="30" viewBox="0 0 20 30" fill="none" aria-hidden="true">
+                    <rect x="1.5" y="1.5" width="17" height="27" rx="8.5" stroke="currentColor" stroke-width="1.5"></rect>
+                    <circle class="scroll-wheel" cx="10" cy="8.5" r="2" fill="currentColor"></circle>
+                </svg>
+                <svg class="scroll-chevron" width="14" height="8" viewBox="0 0 14 8" fill="none" aria-hidden="true">
+                    <path d="M1.5 1.5L7 6.5L12.5 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span class="scroll-label">Scroll</span>
+            </a>
+        </section>
+
+        <section class="section" id="experience">
+            <div class="exp-timeline">
+                <div class="exp-head-row">
+                    <h2>Experience</h2>
+                    <span class="exp-pill exp-pill--active">Sep 2025 &ndash; Jul 2026 &middot; 11 mos</span>
+                </div>
+                <div class="stack exp-stack">
+                    <div class="exp-item exp-item--current">
+                        <span class="exp-node exp-node--pulse" aria-hidden="true"></span>
+                        <article class="card">
+                            <div class="card-head">
+                                <div class="exp-lockup">
+                                    <span class="company-logo-wrap">
+                                        <img
+                                            class="company-logo company-logo--deloitte"
+                                            src="assets/img/deloitte.svg"
+                                            alt="Deloitte logo"
+                                            loading="lazy"
+                                            decoding="async"
+                                        />
+                                    </span>
+                                    <div>
+                                        <h3>Associate Analyst &mdash; Deloitte</h3>
+                                        <span class="meta">Bengaluru, India &middot; Sept 2025 &ndash; July 2026</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <ul class="bullet-list">
+                                <li>Engineered Python-based backend scripts and optimized SQL queries, cutting operational turnaround time by 60%.</li>
+                                <li>Automated data extraction and processing pipelines handling 10,000+ unstructured transactional records daily.</li>
+                            </ul>
+                        </article>
+                        <div class="exp-bridge-meta" aria-hidden="true">
+                            <span class="exp-pill">Nov 2024 &ndash; Jan 2025 &middot; 3 mos</span>
+                        </div>
+                    </div>
+
+                    <div class="exp-item exp-item--past">
+                        <span class="exp-node" aria-hidden="true"></span>
+                        <article class="card">
+                            <div class="card-head">
+                                <div class="exp-lockup">
+                                    <span class="company-logo-wrap">
+                                        <img
+                                            class="company-logo company-logo--infosys"
+                                            src="assets/img/infosys.svg"
+                                            alt="Infosys logo"
+                                            loading="lazy"
+                                            decoding="async"
+                                        />
+                                    </span>
+                                    <div>
+                                        <h3>Software Engineering Intern &mdash; Infosys Springboard</h3>
+                                        <span class="meta">Remote &middot; Nov 2024 &ndash; Jan 2025</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <ul class="bullet-list">
+                                <li>Built responsive React.js frontends and scalable Python backend APIs.</li>
+                                <li>Collaborated in Agile design reviews and deployed production-ready RESTful endpoints.</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <h2>Skills &amp; Tech Stack</h2>
+            <ul class="tag-list">
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>Django</li>
+                <li>FastAPI</li>
+                <li>React.js</li>
+                <li>SQL / PostgreSQL</li>
+                <li>MongoDB</li>
+                <li>RESTful APIs</li>
+                <li>Docker</li>
+                <li>AWS EC2</li>
+                <li>Linux / Bash</li>
+                <li>Git / GitHub</li>
+                <li>LLM Integrations</li>
+                <li>Android</li>
+                <li>Antigravity</li>
+                <li>Claude Code</li>
+                <li>Ollama</li>
+                <li>GenAI</li>
+            </ul>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="section-head">
+                <h2>Projects</h2>
+                <span id="projects-source" class="meta"></span>
+            </div>
+            <div id="projects-container" class="projects-grid">
+                <p class="status-text">Loading projects...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="container footer-row">
+            <p>Rohit Singh &middot; Software Engineer</p>
+            <div class="footer-links">
+                <a href="https://rohiyaa.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">Website</a>
+                <a href="https://github.com/RohitSingh-04" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/rohiyaa" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/hero_scroll.js"></script>
+    <script src="assets/js/fetch_project.js"></script>
+</body>
+</html>
