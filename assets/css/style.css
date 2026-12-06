@@ -227,8 +227,8 @@ a:hover {
     --hero-scroll: 0;
     position: relative;
     display: grid;
-    grid-template-columns: minmax(0, 0.95fr) minmax(400px, 1.15fr);
-    gap: 24px;
+    grid-template-columns: minmax(0, 0.9fr) minmax(440px, 1.28fr);
+    gap: 20px;
     align-items: center;
     min-height: calc(100vh - 58px);
     min-height: calc(100dvh - 58px);
@@ -274,16 +274,17 @@ a:hover {
 }
 
 .hero-media {
+    --hero-scale: 1.22;
+    --hero-hover: 0;
     position: relative;
     width: 100%;
-    max-width: 660px;
+    max-width: 740px;
     justify-self: end;
     align-self: end;
     display: flex;
     align-items: flex-end;
     justify-content: center;
     overflow: hidden;
-    pointer-events: none;
 }
 
 .hero-media::before {
@@ -300,14 +301,21 @@ a:hover {
     z-index: 1;
     width: 100%;
     height: auto;
-    max-height: calc(100dvh - 84px);
+    max-height: calc(100dvh - 64px);
     display: block;
     object-fit: contain;
-    transform: translateY(calc(var(--hero-scroll) * 40px)) scale(calc(1.2 - var(--hero-scroll) * 0.08));
+    transform: translateY(calc(var(--hero-scroll) * 40px)) scale(calc(var(--hero-scale) + var(--hero-hover) - var(--hero-scroll) * 0.08));
     transform-origin: 54% 100%;
     opacity: calc(1 - var(--hero-scroll) * 0.95);
     filter: var(--hero-shadow) blur(calc(var(--hero-scroll) * 6px));
+    transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
     will-change: transform, opacity, filter;
+}
+
+@media (min-width: 761px) and (hover: hover) {
+    .hero-media:hover {
+        --hero-hover: 0.055;
+    }
 }
 
 .scroll-indicator {
@@ -923,17 +931,14 @@ a:hover {
 
 @media (max-width: 1040px) and (min-width: 761px) {
     .hero {
-        grid-template-columns: minmax(0, 0.88fr) minmax(380px, 1.25fr);
-        gap: 12px;
+        grid-template-columns: minmax(0, 0.84fr) minmax(410px, 1.32fr);
+        gap: 10px;
     }
 
     .hero-media {
+        --hero-scale: 1.24;
         max-width: none;
         width: 100%;
-    }
-
-    .hero-media img {
-        transform: translateY(calc(var(--hero-scroll) * 40px)) scale(calc(1.24 - var(--hero-scroll) * 0.08));
     }
 }
 
