@@ -4,6 +4,8 @@ const DEPLOYED_PROJECT_JSON_URL = "https://raw.githubusercontent.com/RohitSingh-
 const DEV_PROJECT_JSON_URL = "../PortfolioProjectManager/projects.json";
 const FALLBACK_ICON_URL = "assets/img/code-icon.svg";
 const DEBUG = false;
+const cacheBuster = `?v=${Date.now()}`;
+
 function normalizeGitHubRawUrl(rawUrl) {
     const trimmed = (rawUrl || "").trim();
     if (!trimmed) return "";
@@ -145,7 +147,7 @@ async function fetch_projects() {
     }
 
     try {
-        const response = await fetch(PROJECT_JSON_URL, { cache: "no-store" });
+        const response = await fetch(PROJECT_JSON_URL+cacheBuster, { cache: "no-store" });
         if (!response.ok) {
             throw new Error(`HTTP ${response.status} ${response.statusText}`);
         }
